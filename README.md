@@ -12,5 +12,5 @@ To jest moje repozytorium z pierwszych ćwiczeń z przedmiotu \*\*PGO\*\*.
 
 \## Autor
 
-Imię Nazwisko
+Wiktor Kralewski s35696
 
